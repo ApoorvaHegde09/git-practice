@@ -1,0 +1,9 @@
+git init
+git clone
+git branch branch1
+git branch -M main
+New-Item feature.txt
+git add feature.txt
+git commit -m "initial commits"
+git status
+
