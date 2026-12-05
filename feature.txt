@@ -7,3 +7,9 @@ git add feature.txt
 git commit -m "initial commits"
 git status
 
+git log   // history
+git log --oneline  //commit history
+
+
+
+
